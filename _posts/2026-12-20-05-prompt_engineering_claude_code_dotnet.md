@@ -437,6 +437,6 @@ Claude Code می‌تواند اسکرین‌شات بخواند. وقتی را�
 
 برای ادامه‌ی مسیر، این نوشته‌ها را ببینید:
 
-- [آناتومی پوشه‌ی .claude](/posts/anatomy_of_the_claude_folder/) برای اینکه بدانید CLAUDE.md و ruleها و skillها کجای ساختار کامل پوشه می‌نشینند
-- [مسلط شدن به CLAUDE.md برای .NET](/posts/claude_md_mastery_dotnet/) برای قالب‌های آماده و ساختار حافظه
-- [skillها در Claude Code](/posts/skills_claude_code/) برای تبدیل جریان‌های کاری تکراری به skill
+- [آناتومی پوشه‌ی .claude](https://learn.mhkarami97.ir/posts/anatomy_of_the_claude_folder/) برای اینکه بدانید CLAUDE.md و ruleها و skillها کجای ساختار کامل پوشه می‌نشینند
+- [مسلط شدن به CLAUDE.md برای .NET](https://learn.mhkarami97.ir/posts/claude_md_mastery_dotnet/) برای قالب‌های آماده و ساختار حافظه
+- [skillها در Claude Code](https://learn.mhkarami97.ir/posts/skills_claude_code/) برای تبدیل جریان‌های کاری تکراری به skill

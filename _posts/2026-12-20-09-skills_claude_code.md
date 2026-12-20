@@ -14,7 +14,7 @@ tags: [Claude Code, .NET, AI, Skills, Workflow]
 
 این راهنما پوشش می‌دهد که چطور skill خودتان را بنویسید: فرمت SKILL.md، آرگومان‌ها، تزریق پویای context، واگذاری به subagent و الگوهای طراحی که چند بار بازنویسی طول کشید تا به آن‌ها برسم.
 
-**پیش‌نیاز:** فرض می‌کنم قبلاً با Claude Code کار کرده‌اید و یک `CLAUDE.md` کارآمد در پروژه‌تان دارید. اگر نه، [آناتومی پوشه‌ی .claude](/posts/anatomy_of_the_claude_folder/) و [راه‌اندازی CLAUDE.md](/posts/claude_md_mastery_dotnet/) این فاصله را پر می‌کنند.
+**پیش‌نیاز:** فرض می‌کنم قبلاً با Claude Code کار کرده‌اید و یک `CLAUDE.md` کارآمد در پروژه‌تان دارید. اگر نه، [آناتومی پوشه‌ی .claude](https://learn.mhkarami97.ir/posts/anatomy_of_the_claude_folder/) و [راه‌اندازی CLAUDE.md](https://learn.mhkarami97.ir/posts/claude_md_mastery_dotnet/) این فاصله را پر می‌کنند.
 
 برویم سراغش.
 

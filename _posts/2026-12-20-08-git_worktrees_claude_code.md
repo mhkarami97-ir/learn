@@ -430,7 +430,7 @@ claude -w fix-pagination                           # the quick cursor bug fix
 claude -w auth-refactor --permission-mode plan     # the risky refactor, in Plan Mode
 ```
 
-ترمینال ۱ کل فیچر notificationها را می‌سازد. ترمینال ۲ باگ را رفع می‌کند؛ کامیت می‌کنم و هنگام خروج به Claude می‌گویم worktree را نگه دارد تا بعداً merge کنم. ترمینال ۳ در [Plan Mode](/posts/plan_mode_claude_code/) شروع می‌شود چون بازنویسی authentication از نظر معماری مهم است؛ Claude پلنی پیشنهاد می‌دهد، با `Ctrl+G` ویرایشش می‌کنم و بعد پیاده‌سازی می‌کند. هر سه هم‌زمان اجرا می‌شوند و هیچ‌کدام نمی‌توانند دیگری را ببینند یا لگدمال کنند.
+ترمینال ۱ کل فیچر notificationها را می‌سازد. ترمینال ۲ باگ را رفع می‌کند؛ کامیت می‌کنم و هنگام خروج به Claude می‌گویم worktree را نگه دارد تا بعداً merge کنم. ترمینال ۳ در [Plan Mode](https://learn.mhkarami97.ir/posts/plan_mode_claude_code/) شروع می‌شود چون بازنویسی authentication از نظر معماری مهم است؛ Claude پلنی پیشنهاد می‌دهد، با `Ctrl+G` ویرایشش می‌کنم و بعد پیاده‌سازی می‌کند. هر سه هم‌زمان اجرا می‌شوند و هیچ‌کدام نمی‌توانند دیگری را ببینند یا لگدمال کنند.
 
 ### merge و پاکسازی
 
